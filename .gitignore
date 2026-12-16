@@ -1,0 +1,31 @@
+
+# macOS system files
+.DS_Store
+__MACOSX/
+._*
+
+# Raw EEG data
+*.edf
+*.edf.seizures
+data/*
+!data/README.md
+
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.mat
+slprj/
+
+# Editor settings
+.vscode/
+
+# Archives
+*.zip
+
+# Original coursework documents
+docs/
+
+# Original coursework figures
+results/figures/
